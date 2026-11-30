@@ -6,23 +6,23 @@
     "+^v[4-9]+(\\.[0-9]+){0,2}$"
   ],
   "branches": {
-    "main": "0911ee96d2d6c8def97122c36c5cadd93829a4b4"
+    "main": "776237d428f23fefc3d9e0fe1962921cbcd53e17"
   },
   "defaultBranch": "main",
   "latestMajorVersions": 1,
   "latestVersionsPerMajor": 2,
   "tags": {
     "v4": {
-      "commit": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "tag": "5895b2c9be147bc7f1c75ce72c5cb577febb1907"
+      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+      "tag": "bf58c2ac1f8060aa73f1225f461c80391348076a"
     },
-    "v4.39.2": {
-      "commit": "1fc58d04a4d4374f921bdac573c3811c240f9c26",
-      "tag": "bd01fe9e80db3cb1eb1368bd8f61d3eb5f43d1f4"
+    "v4.39.4": {
+      "commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+      "tag": "e0462179768953fd6790193e15caaef674ff709e"
     },
-    "v4.39.3": {
-      "commit": "33d7b85da1a04171e211befe2c739303b9a4c066",
-      "tag": "f3bbb05694c2f74569081c28664c0866d64dec21"
+    "v4.39.5": {
+      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+      "tag": "e274593ecfcbcdc39c8f034978d84614cebcb71d"
     }
   }
 }
