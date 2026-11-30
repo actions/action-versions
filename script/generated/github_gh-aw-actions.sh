@@ -1,9 +1,9 @@
 mkdir github_gh-aw-actions
 pushd github_gh-aw-actions
-curl -s -S -L -o '221ba4f4319de6b8e809d1a15528b3ae6a818aa5.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/221ba4f4319de6b8e809d1a15528b3ae6a818aa5'
-curl -s -S -L -o '221ba4f4319de6b8e809d1a15528b3ae6a818aa5.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/221ba4f4319de6b8e809d1a15528b3ae6a818aa5'
-curl -s -S -L -o '4607d462dc213dbe54d02f77ec31215776fd5554.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/4607d462dc213dbe54d02f77ec31215776fd5554'
-curl -s -S -L -o '4607d462dc213dbe54d02f77ec31215776fd5554.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/4607d462dc213dbe54d02f77ec31215776fd5554'
-curl -s -S -L -o '406c7719e31d7fe354224d4bb8fe3d4aeb47da1c.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/406c7719e31d7fe354224d4bb8fe3d4aeb47da1c'
-curl -s -S -L -o '406c7719e31d7fe354224d4bb8fe3d4aeb47da1c.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/406c7719e31d7fe354224d4bb8fe3d4aeb47da1c'
+curl -s -S -L -o 'b907753c079ddd7d6829a0d8c24e02e818b4b45f.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/b907753c079ddd7d6829a0d8c24e02e818b4b45f'
+curl -s -S -L -o 'b907753c079ddd7d6829a0d8c24e02e818b4b45f.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/b907753c079ddd7d6829a0d8c24e02e818b4b45f'
+curl -s -S -L -o '367d4dc4e89caf85422092845006e4a4a660d926.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/367d4dc4e89caf85422092845006e4a4a660d926'
+curl -s -S -L -o '367d4dc4e89caf85422092845006e4a4a660d926.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/367d4dc4e89caf85422092845006e4a4a660d926'
+curl -s -S -L -o 'd7852d91d5d1d13e7848771edab8bd1792a08651.tar.gz' 'https://api.github.com/repos/github/gh-aw-actions/tarball/d7852d91d5d1d13e7848771edab8bd1792a08651'
+curl -s -S -L -o 'd7852d91d5d1d13e7848771edab8bd1792a08651.zip' 'https://api.github.com/repos/github/gh-aw-actions/zipball/d7852d91d5d1d13e7848771edab8bd1792a08651'
 popd
