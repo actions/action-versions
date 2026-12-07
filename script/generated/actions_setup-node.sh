@@ -1,7 +1,7 @@
 mkdir actions_setup-node
 pushd actions_setup-node
-curl -s -S -L -o '101b3474143230c3562bd21f0b3c3f8254784571.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/101b3474143230c3562bd21f0b3c3f8254784571'
-curl -s -S -L -o '101b3474143230c3562bd21f0b3c3f8254784571.zip' 'https://api.github.com/repos/actions/setup-node/zipball/101b3474143230c3562bd21f0b3c3f8254784571'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.zip' 'https://api.github.com/repos/actions/setup-node/zipball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
 curl -s -S -L -o '3235b876344d2a9aa001b8d1453c930bba69e610.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/3235b876344d2a9aa001b8d1453c930bba69e610'
 curl -s -S -L -o '3235b876344d2a9aa001b8d1453c930bba69e610.zip' 'https://api.github.com/repos/actions/setup-node/zipball/3235b876344d2a9aa001b8d1453c930bba69e610'
 curl -s -S -L -o '9ced9a43a244f3ac94f13bfd896db8c8f30da67a.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/9ced9a43a244f3ac94f13bfd896db8c8f30da67a'
@@ -74,10 +74,12 @@ curl -s -S -L -o '48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e.tar.gz' 'https://api.
 curl -s -S -L -o '48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e.zip' 'https://api.github.com/repos/actions/setup-node/zipball/48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e'
 curl -s -S -L -o '249970729cb0ef3589644e2896645e5dc5ba9c38.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/249970729cb0ef3589644e2896645e5dc5ba9c38'
 curl -s -S -L -o '249970729cb0ef3589644e2896645e5dc5ba9c38.zip' 'https://api.github.com/repos/actions/setup-node/zipball/249970729cb0ef3589644e2896645e5dc5ba9c38'
-curl -s -S -L -o '949feb2413d6458794dcd2491c4babbbce0c15c1.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/949feb2413d6458794dcd2491c4babbbce0c15c1'
-curl -s -S -L -o '949feb2413d6458794dcd2491c4babbbce0c15c1.zip' 'https://api.github.com/repos/actions/setup-node/zipball/949feb2413d6458794dcd2491c4babbbce0c15c1'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.zip' 'https://api.github.com/repos/actions/setup-node/zipball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
 curl -s -S -L -o '820762786026740c76f36085b0efc47a31fe5020.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/820762786026740c76f36085b0efc47a31fe5020'
 curl -s -S -L -o '820762786026740c76f36085b0efc47a31fe5020.zip' 'https://api.github.com/repos/actions/setup-node/zipball/820762786026740c76f36085b0efc47a31fe5020'
 curl -s -S -L -o '949feb2413d6458794dcd2491c4babbbce0c15c1.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/949feb2413d6458794dcd2491c4babbbce0c15c1'
 curl -s -S -L -o '949feb2413d6458794dcd2491c4babbbce0c15c1.zip' 'https://api.github.com/repos/actions/setup-node/zipball/949feb2413d6458794dcd2491c4babbbce0c15c1'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.tar.gz' 'https://api.github.com/repos/actions/setup-node/tarball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+curl -s -S -L -o '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce.zip' 'https://api.github.com/repos/actions/setup-node/zipball/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
 popd
