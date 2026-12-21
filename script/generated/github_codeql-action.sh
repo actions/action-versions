@@ -1,11 +1,11 @@
 mkdir github_codeql-action
 pushd github_codeql-action
-curl -s -S -L -o '0911ee96d2d6c8def97122c36c5cadd93829a4b4.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/0911ee96d2d6c8def97122c36c5cadd93829a4b4'
-curl -s -S -L -o '0911ee96d2d6c8def97122c36c5cadd93829a4b4.zip' 'https://api.github.com/repos/github/codeql-action/zipball/0911ee96d2d6c8def97122c36c5cadd93829a4b4'
-curl -s -S -L -o '33d7b85da1a04171e211befe2c739303b9a4c066.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/33d7b85da1a04171e211befe2c739303b9a4c066'
-curl -s -S -L -o '33d7b85da1a04171e211befe2c739303b9a4c066.zip' 'https://api.github.com/repos/github/codeql-action/zipball/33d7b85da1a04171e211befe2c739303b9a4c066'
-curl -s -S -L -o '1fc58d04a4d4374f921bdac573c3811c240f9c26.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/1fc58d04a4d4374f921bdac573c3811c240f9c26'
-curl -s -S -L -o '1fc58d04a4d4374f921bdac573c3811c240f9c26.zip' 'https://api.github.com/repos/github/codeql-action/zipball/1fc58d04a4d4374f921bdac573c3811c240f9c26'
-curl -s -S -L -o '33d7b85da1a04171e211befe2c739303b9a4c066.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/33d7b85da1a04171e211befe2c739303b9a4c066'
-curl -s -S -L -o '33d7b85da1a04171e211befe2c739303b9a4c066.zip' 'https://api.github.com/repos/github/codeql-action/zipball/33d7b85da1a04171e211befe2c739303b9a4c066'
+curl -s -S -L -o 'ae92842b0e1a71cb1096410484456aebdbfe6541.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/ae92842b0e1a71cb1096410484456aebdbfe6541'
+curl -s -S -L -o 'ae92842b0e1a71cb1096410484456aebdbfe6541.zip' 'https://api.github.com/repos/github/codeql-action/zipball/ae92842b0e1a71cb1096410484456aebdbfe6541'
+curl -s -S -L -o '536ab0cf61cdc964bbc218ac93b5274e7c297b2c.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
+curl -s -S -L -o '536ab0cf61cdc964bbc218ac93b5274e7c297b2c.zip' 'https://api.github.com/repos/github/codeql-action/zipball/536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
+curl -s -S -L -o '819595899d1cfe1cc8699600736abce75d59edb3.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/819595899d1cfe1cc8699600736abce75d59edb3'
+curl -s -S -L -o '819595899d1cfe1cc8699600736abce75d59edb3.zip' 'https://api.github.com/repos/github/codeql-action/zipball/819595899d1cfe1cc8699600736abce75d59edb3'
+curl -s -S -L -o '536ab0cf61cdc964bbc218ac93b5274e7c297b2c.tar.gz' 'https://api.github.com/repos/github/codeql-action/tarball/536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
+curl -s -S -L -o '536ab0cf61cdc964bbc218ac93b5274e7c297b2c.zip' 'https://api.github.com/repos/github/codeql-action/zipball/536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
 popd
