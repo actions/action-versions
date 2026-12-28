@@ -1,7 +1,7 @@
 mkdir actions_setup-python
 pushd actions_setup-python
-curl -s -S -L -o '6d4fd22b20465ccc0f7354476588e8df7c9ca0e0.tar.gz' 'https://api.github.com/repos/actions/setup-python/tarball/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
-curl -s -S -L -o '6d4fd22b20465ccc0f7354476588e8df7c9ca0e0.zip' 'https://api.github.com/repos/actions/setup-python/zipball/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
+curl -s -S -L -o 'bb5e5575e12eb054fcabfc659449102a2e4d0c9d.tar.gz' 'https://api.github.com/repos/actions/setup-python/tarball/bb5e5575e12eb054fcabfc659449102a2e4d0c9d'
+curl -s -S -L -o 'bb5e5575e12eb054fcabfc659449102a2e4d0c9d.zip' 'https://api.github.com/repos/actions/setup-python/zipball/bb5e5575e12eb054fcabfc659449102a2e4d0c9d'
 curl -s -S -L -o 'e9aba2c848f5ebd159c070c61ea2c4e2b122355e.tar.gz' 'https://api.github.com/repos/actions/setup-python/tarball/e9aba2c848f5ebd159c070c61ea2c4e2b122355e'
 curl -s -S -L -o 'e9aba2c848f5ebd159c070c61ea2c4e2b122355e.zip' 'https://api.github.com/repos/actions/setup-python/zipball/e9aba2c848f5ebd159c070c61ea2c4e2b122355e'
 curl -s -S -L -o '6c4e46d258ee4bf9a1263c78a91ec029bbe54cf0.tar.gz' 'https://api.github.com/repos/actions/setup-python/tarball/6c4e46d258ee4bf9a1263c78a91ec029bbe54cf0'
